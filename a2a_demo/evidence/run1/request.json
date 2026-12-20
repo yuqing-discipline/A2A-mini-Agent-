@@ -1,0 +1,25 @@
+{
+  "jsonrpc": "2.0",
+  "id": "demo-request-1",
+  "method": "message/send",
+  "params": {
+    "message": {
+      "role": "user",
+      "messageId": "msg-9a9c9565b396",
+      "contextId": "ctx-f87982a243cf",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "18 人，预算 1,100 元，请核算成本并给出是否可执行的结论。"
+        },
+        {
+          "kind": "data",
+          "data": {
+            "people": 18,
+            "budget": 1100
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "task-fcf5b8f96fc1",
+  "contextId": "ctx-f87982a243cf",
+  "kind": "task",
+  "status": {
+    "state": "completed",
+    "timestamp": "2026-12-20T02:18:07.039222Z"
+  },
+  "artifacts": [
+    {
+      "artifactId": "artifact-09170e71341b",
+      "name": "planning-result",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "结论：不可执行（超预算）\n场景：18 人，预算 1,100 元\n成本：1,160 元（固定成本 800 元 + 20 元/人 × 18 人）\n超支金额：60 元\n建议：\n1. 将人数从 18 人减至 15 人（减少 3 人），成本降至 1,100 元，不超过预算；\n2. 将预算从 1,100 元提高至 1,160 元（增加 60 元）。"
+        },
+        {
+          "kind": "data",
+          "data": {
+            "scenario": {
+              "people": 18,
+              "budget": 1100
+            },
+            "analysis": {
+              "people": 18,
+              "budget": 1100,
+              "fixed_cost": 800,
+              "per_person_cost": 20,
+              "cost": 1160,
+              "over_budget": true,
+              "overage": 60,
+              "max_people_within_budget": 15,
+              "min_budget_required": 1160
+            },
+            "conclusion": {
+              "executable": false,
+              "verdict": "不可执行（超预算）",
+              "over_budget_amount": 60,
+              "summary": "成本 1,160 元，超出预算 60 元，结论为不可执行。",
+              "suggestions": [
+                "将人数从 18 人减至 15 人（减少 3 人），成本降至 1,100 元，不超过预算",
+                "将预算从 1,100 元提高至 1,160 元（增加 60 元）"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "service": "planner",
+    "pid": 52076,
+    "trace": {
+      "context_id": "ctx-f87982a243cf",
+      "analyst_card_url": "http://127.0.0.1:8002/.well-known/agent-card.json",
+      "analyst_skill": "cost-analysis",
+      "analyst_task_id": "task-823f1d584958",
+      "analyst_pid": 53724,
+      "analyst_url": "http://127.0.0.1:8002/"
+    }
+  }
+}

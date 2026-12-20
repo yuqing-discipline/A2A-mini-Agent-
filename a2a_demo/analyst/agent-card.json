@@ -1,0 +1,23 @@
+{
+  "name": "Budget Analyst Agent",
+  "description": "活动成本核算分析智能体：按成本公式计算总成本、是否超预算、超支金额与预算内最多人数，不提供最终决策。",
+  "url": "http://127.0.0.1:8002/",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["application/json", "text/plain"],
+  "defaultOutputModes": ["application/json", "text/plain"],
+  "skills": [
+    {
+      "id": "cost-analysis",
+      "name": "活动成本核算",
+      "description": "按成本公式 cost = 800 + 20 × people 计算成本，并返回是否超预算、超支金额、预算内最多人数与最低所需预算。",
+      "tags": ["cost", "budget", "analysis"],
+      "examples": ["18 人，预算 1100 元"],
+      "inputModes": ["application/json", "text/plain"],
+      "outputModes": ["application/json", "text/plain"]
+    }
+  ]
+}

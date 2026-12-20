@@ -1,0 +1,41 @@
+{
+  "name": "Budget Planner Agent",
+  "description": "活动预算规划智能体：确认 Analyst 能力卡后通过真实 HTTP 调用 Analyst，生成可执行结论、超支金额与调整建议。",
+  "url": "http://127.0.0.1:8001/",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "skills": [
+    {
+      "id": "budget-planning",
+      "name": "预算规划与结论",
+      "description": "编排 Analyst 的成本核算结果，输出可执行/不可执行判断、超支金额与减少人数或提高预算的建议。",
+      "tags": [
+        "budget",
+        "planning",
+        "decision"
+      ],
+      "examples": [
+        "18 人，预算 1100 元"
+      ],
+      "inputModes": [
+        "application/json",
+        "text/plain"
+      ],
+      "outputModes": [
+        "application/json",
+        "text/plain"
+      ]
+    }
+  ]
+}

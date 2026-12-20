@@ -1,0 +1,77 @@
+2026-12-20 10:18:07 INFO [analyst pid=36376] 服务启动：analyst http://127.0.0.1:8002/ pid=36376
+2026-12-20 10:18:08 INFO [analyst pid=36376] HTTP 127.0.0.1 "GET /health HTTP/1.1" 200 -
+2026-12-20 10:18:08 INFO [analyst pid=36376] HTTP 127.0.0.1 "GET /.well-known/agent-card.json HTTP/1.1" 200 -
+2026-12-20 10:18:08 INFO [analyst pid=36376] HTTP 127.0.0.1 "GET /.well-known/agent-card.json HTTP/1.1" 200 -
+2026-12-20 10:18:08 INFO [analyst pid=36376] 收到 JSON-RPC 请求：
+{
+  "jsonrpc": "2.0",
+  "id": "req-9465df76df67",
+  "method": "message/send",
+  "params": {
+    "message": {
+      "role": "user",
+      "messageId": "msg-39c32df9feae",
+      "contextId": "ctx-64a07f774404",
+      "parts": [
+        {
+          "kind": "text",
+          "text": "请核算：18 人，预算 1100 元。"
+        },
+        {
+          "kind": "data",
+          "data": {
+            "people": 18,
+            "budget": 1100
+          }
+        }
+      ]
+    }
+  }
+}
+2026-12-20 10:18:08 INFO [analyst pid=36376] 核算完成 task=task-b6ddcfdca3ad people=18 budget=1100 cost=1160 over_budget=True
+2026-12-20 10:18:08 INFO [analyst pid=36376] 返回 JSON-RPC 响应：
+{
+  "jsonrpc": "2.0",
+  "id": "req-9465df76df67",
+  "result": {
+    "id": "task-b6ddcfdca3ad",
+    "contextId": "ctx-64a07f774404",
+    "kind": "task",
+    "status": {
+      "state": "completed",
+      "timestamp": "2026-12-20T02:18:08.115623Z"
+    },
+    "artifacts": [
+      {
+        "artifactId": "artifact-b7ce40decb11",
+        "name": "cost-analysis",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "成本 1,160 元，预算 1,100 元，超预算 60 元；预算内最多 15 人。"
+          },
+          {
+            "kind": "data",
+            "data": {
+              "people": 18,
+              "budget": 1100,
+              "fixed_cost": 800,
+              "per_person_cost": 20,
+              "cost": 1160,
+              "over_budget": true,
+              "overage": 60,
+              "max_people_within_budget": 15,
+              "min_budget_required": 1160
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "service": "analyst",
+      "pid": 36376,
+      "formula": "cost = 800 + 20 * people"
+    }
+  }
+}
+2026-12-20 10:18:08 INFO [analyst pid=36376] HTTP 127.0.0.1 "POST / HTTP/1.1" 200 -

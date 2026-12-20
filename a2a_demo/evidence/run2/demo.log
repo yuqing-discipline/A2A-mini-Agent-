@@ -1,0 +1,19 @@
+[1/5] 启动 Analyst 服务：http://127.0.0.1:8002/
+      Analyst pid=36376
+[2/5] 启动 Planner 服务：http://127.0.0.1:8001/
+      Planner pid=50020
+[3/5] 健康检查通过：Analyst pid=36376，Planner pid=50020；已获取两份 Agent Card
+[4/5] 发送真实 HTTP 请求：POST http://127.0.0.1:8001/  method=message/send
+[5/5] 验收断言全部通过（10/10）
+
+结论：不可执行（超预算）
+场景：18 人，预算 1,100 元
+成本：1,160 元（固定成本 800 元 + 20 元/人 × 18 人）
+超支金额：60 元
+建议：
+1. 将人数从 18 人减至 15 人（减少 3 人），成本降至 1,100 元，不超过预算；
+2. 将预算从 1,100 元提高至 1,160 元（增加 60 元）。
+
+交接追踪：Planner pid=50020 → Analyst pid=36376，Analyst task=task-b6ddcfdca3ad
+证据目录：C:\Users\mechrevo\OneDrive\文档\deepseek-harness\default-workspace\a2a_demo\evidence\run2
+结果文件：result.md、result.json、request.json、response.json、analyst.log、planner.log、meta.json

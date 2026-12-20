@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "error": null,
+  "exit_code": 0,
+  "scenario": {
+    "people": 18,
+    "budget": 1100
+  },
+  "analyst_port": 8002,
+  "planner_port": 8001,
+  "analyst_url": "http://127.0.0.1:8002/",
+  "planner_url": "http://127.0.0.1:8001/",
+  "analyst_pid": 53724,
+  "planner_pid": 52076,
+  "context_id": "ctx-f87982a243cf",
+  "planner_task_id": "task-fcf5b8f96fc1",
+  "analyst_task_id": "task-823f1d584958",
+  "conclusion": "不可执行（超预算）",
+  "cost": 1160,
+  "overage": 60,
+  "evidence_dir": "C:\\Users\\mechrevo\\OneDrive\\文档\\deepseek-harness\\default-workspace\\a2a_demo\\evidence\\run1"
+}
